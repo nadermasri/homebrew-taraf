@@ -1,6 +1,6 @@
 cask "taraf" do
-  version "0.4.2"
-  sha256 "67ca1fe2f3170e5e5b847404b195c9ef5b0467676a250d4b31fa22ee87a170ce"
+  version "0.5.0"
+  sha256 "beb68c3c6e5ae92b90a70b59a2324d292f28b1a8f53e9502acd54ba293fba3a7"
 
   url "https://github.com/nadermasri/taraf/releases/download/v#{version}/Taraf-#{version}.zip"
   name "Taraf"
